@@ -1,0 +1,27 @@
+/* BubbleTec: identidade "terminal retrô" (as mesmas cores dos vídeos) */
+:root {
+  --noite: #06141F; --fundo: #0D3848; --ciano: #2EF5DC; --laranja: #FF9F1C; --creme: #F2FFFC; --mudo: #9DB8BE;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; color: var(--creme); line-height: 1.65;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  background: radial-gradient(ellipse at top, var(--fundo), var(--noite) 70%) fixed;
+}
+main { max-width: 760px; margin: 0 auto; padding: 48px 24px 72px; }
+header { display: flex; align-items: center; gap: 18px; margin-bottom: 32px; }
+header img { width: 72px; height: 72px; border-radius: 50%; }
+header a { color: inherit; text-decoration: none; }
+h1 { font-size: 2rem; margin: 0; letter-spacing: .5px; }
+h1 span { color: var(--ciano); }
+.slogan { font-family: Consolas, "Courier New", monospace; color: var(--creme); margin: 4px 0 0;
+  background: rgba(0,0,0,.35); border: 1px solid rgba(46,245,220,.4); border-radius: 6px; padding: 2px 10px;
+  display: inline-block; font-size: .95rem; }
+.slogan::before { content: "> "; color: var(--ciano); }
+h2 { color: var(--ciano); font-size: 1.2rem; margin-top: 32px; }
+a { color: var(--laranja); }
+nav { margin-top: 40px; padding-top: 16px; border-top: 1px solid rgba(46,245,220,.25); font-size: .95rem; }
+nav a { margin-right: 18px; }
+.mudo { color: var(--mudo); font-size: .9rem; }
+.botao { display: inline-block; margin-top: 8px; padding: 10px 18px; border-radius: 8px; background: var(--laranja);
+  color: var(--noite); font-weight: 600; text-decoration: none; }
